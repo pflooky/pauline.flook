@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pauline Flook - Socialiser, Gym Enthusiast, Pilates Lover, and Open House Explorer">
+    <title>Pauline Flook</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <img src="image.jpg" alt="Pauline Flook" class="hero-image">
+                <div class="image-overlay"></div>
+            </div>
+            <h1 class="hero-title">G'day, I'm Pauline Flook</h1>
+            <p class="hero-subtitle">Socialiser • Gym Enthusiast • Pilates Lover • Open House Explorer</p>
+            <div class="scroll-indicator">
+                <span>Scroll down</span>
+                <div class="arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p class="intro-text">I'm a true blue Aussie who loves life, laughs, and the occasional open house (even when I'm not buying).</p>
+                
+                <div class="interests-grid">
+                    <div class="interest-card" data-interest="socialising">
+                        <div class="interest-icon">🍷</div>
+                        <h3>Socialising</h3>
+                        <p>Love catching up with mates over a good chat</p>
+                    </div>
+                    <div class="interest-card" data-interest="gym">
+                        <div class="interest-icon">💪</div>
+                        <h3>Gym</h3>
+                        <p>Getting those gains, one rep at a time</p>
+                    </div>
+                    <div class="interest-card" data-interest="pilates">
+                        <div class="interest-icon">🧘</div>
+                        <h3>Pilates</h3>
+                        <p>Finding my zen and flexibility</p>
+                    </div>
+                    <div class="interest-card" data-interest="peter-alexander">
+                        <div class="interest-icon">👗</div>
+                        <h3>Peter Alexander</h3>
+                        <p>Can't resist a good PJ set</p>
+                    </div>
+                    <div class="interest-card" data-interest="cooking">
+                        <div class="interest-icon">🍚</div>
+                        <h3>Cooking</h3>
+                        <p>I cook a mean cold fried rice (no onion!)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open House Interactive Section -->
+    <section class="open-house-section" id="open-houses">
+        <div class="container">
+            <h2 class="section-title">Open House Adventures</h2>
+            <p class="section-subtitle">I go to open houses when I don't want to buy the house. Sound familiar? 😏</p>
+            
+            <div class="open-house-game">
+                <div class="game-header">
+                    <h3>Rate This Open House</h3>
+                    <p class="game-instruction">Tap the stars to rate how much you'd want to buy this house</p>
+                </div>
+                
+                <div class="house-card" id="houseCard">
+                    <div class="house-image-placeholder">
+                        <img id="houseImage" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=600&fit=crop" alt="House interior" class="house-image">
+                    </div>
+                    <div class="house-details">
+                        <h4 class="house-address" id="houseAddress">123 Harbour View Drive, Bondi</h4>
+                        <p class="house-price" id="housePrice">$2.1M</p>
+                        <p class="house-features" id="houseFeatures">3 bed, 2 bath, ocean views, renovated kitchen</p>
+                    </div>
+                    
+                    <div class="rating-section">
+                        <div class="stars" id="stars">
+                            <span class="star" data-rating="1">⭐</span>
+                            <span class="star" data-rating="2">⭐</span>
+                            <span class="star" data-rating="3">⭐</span>
+                            <span class="star" data-rating="4">⭐</span>
+                            <span class="star" data-rating="5">⭐</span>
+                        </div>
+                        <p class="rating-feedback" id="ratingFeedback">Tap a star to rate!</p>
+                    </div>
+                </div>
+                
+                <button class="next-house-btn" id="nextHouseBtn">Next House →</button>
+                
+                <div class="agent-friendship-card">
+                    <div class="agent-header">
+                        <div class="agent-icon">🤝</div>
+                        <div class="agent-info">
+                            <h4>Real Estate Agent Friendship</h4>
+                            <p class="friendship-status" id="friendshipStatus">👋 Stranger</p>
+                        </div>
+                    </div>
+                    <div class="friendship-counter">
+                        <span class="counter-label">Friendship Points:</span>
+                        <span class="counter-value" id="agentFriendship">0</span>
+                    </div>
+                    <button class="agent-btn" id="agentBtn">Chat with Agent 💬</button>
+                    <p class="agent-tip">Visit houses and rate them to build friendship!</p>
+                </div>
+                
+                <div class="fun-facts">
+                    <h4>Fun Facts About My Open House Adventures</h4>
+                    <ul class="facts-list">
+                        <li>I've been to <span id="housesVisited">0</span> open houses this session</li>
+                        <li>Average rating: <span id="avgRating">0</span>/5 stars</li>
+                        <li>Houses I actually wanted to buy: <span id="wantedToBuy">0</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- No Onion Section -->
+    <section class="no-onion-section">
+        <div class="container">
+            <h2 class="section-title">Important Notice</h2>
+            <div class="onion-card">
+                <div class="onion-icon">🚫🧅</div>
+                <h3>I Don't Eat Onion</h3>
+                <p>Seriously. Don't even try to sneak it in. I'll know.</p>
+                <button class="onion-btn" id="onionBtn">Try to Convince Me</button>
+                <p class="onion-response" id="onionResponse"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cold Fried Rice Section -->
+    <section class="rice-section">
+        <div class="container">
+            <h2 class="section-title">My Famous Cold Fried Rice</h2>
+            <div class="rice-card">
+                <div class="rice-icon">🍚</div>
+                <p class="rice-text">I cook a mean cold fried rice. It's legendary. No onion, obviously.</p>
+                <div class="rice-interactive">
+                    <button class="rice-btn" id="riceBtn">Want the Recipe?</button>
+                    <div class="recipe-reveal" id="recipeReveal">
+                        <p>Nice try! The recipe is a family secret. But I can tell you it's absolutely delicious and contains zero onions. 😉</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made with ❤️ by Pauline Flook</p>
+            <p class="footer-subtitle">True blue Aussie • Open house explorer • Onion-free zone</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
